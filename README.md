@@ -150,8 +150,8 @@ This project is licensed under the MIT License.
 
 ### Author
 
-Abhishek Kumar
+Soojal Mandal
 MCA – AI/ML Major
 Major Project – Insta- Fit AI Virtual Trial Room
 
-© 2026 Abhishek Kumar – AI Virtual Trial Room Project
+© 2026 Soojal Mandal – AI Virtual Trial Room Project
